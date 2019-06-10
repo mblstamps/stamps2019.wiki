@@ -6,5 +6,8 @@ If you are participating in the course in any way, please review our [Code of Co
 
 Please see these [installation notes](installation-help) for help installing software needed for the course. 
 
-## Schedule
+## Schedule for STAMPS 2019
 
+* [22 July](#22)  
+* [23 July](#23)  
+* [24 July](#24)  
