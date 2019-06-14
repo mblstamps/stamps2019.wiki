@@ -23,23 +23,37 @@ Please see these [installation notes](installation-help) for help installing sof
 ## Workshop Instructors and Lecturers
 * Mihai Pop  
 * Tracy Teal  
-
+* Yana Bromberg  
+* Titus Brown  
+* Ben Callahan  
+* Susan Holmes  
+* Adina Howe  
+* Rob Knight  
+* Mike Lee  
+* Christian Müller
+* Todd Trangen
+* Tandy Warnow  
+* Amy Willis  
 
 ## Workshop TAs
 * Evan Bolyen  
-
+* Bryan Martin
+* Mike Nute
+* Ryan Peek
+* Taylor Reiter
+* Nidhi Shah
+* Pauline Trinh
 
 ## Information
-
 ### Course Communications and Notes
 
-* [Slack](https://stamps2018.slack.com/)
-* [Course etherpad for notes: https://pad.carpentries.org/stamps2018](https://pad.carpentries.org/stamps2018)
-* [Relevant papers: https://www.zotero.org/groups/2210798/mblstamps](https://www.zotero.org/groups/2210798/mblstamps)
-* [Additional resources](https://github.com/mblstamps/stamps2018/wiki/Resources)
-* [Course presentations](https://drive.google.com/open?id=1B99zjB9_9Mf7sNLC3hbUpFSp-Hin_9Wj)
+* Slack
+* Course etherpad for notes: 
+* Relevant papers: 
+* Additional resources
+* Course presentations
 
-## Schedule
+## Schedule in-progress
 
 All activities are in Loeb G70 unless otherwise noted.
 
@@ -52,3 +66,49 @@ All activities are in Loeb G70 unless otherwise noted.
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
 | 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="24"></a> Wednesday, 24 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+|  |   |  
+
+#### <a name="25"></a> Thursday, 25 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="26"></a> Friday, 26 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="27"></a> Saturday, 27 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="28"></a> Sunday, 28 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="29"></a> Monday, 29 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="30"></a> Tuesday, 30 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="31"></a> Wednesday, 31 July
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
+#### <a name="1"></a> Thursday, 1 August
+| **Time**       | **Activity**        |
+| ------------- |:-------------:|
+| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+
