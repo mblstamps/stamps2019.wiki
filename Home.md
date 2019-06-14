@@ -1,6 +1,6 @@
-Welcome to the stamps2019 wiki!
+<h1>Welcome to the STAMPS 2019 wiki!</h1>
 
-This page is the central hub for all things STAMPS 2019 ([#stamps2019](https://twitter.com/hashtag/stamps2019))
+This page is the central hub for all things STAMPS 2019 🙂 ([#stamps2019](https://twitter.com/hashtag/stamps2019))
 
 If you are participating in the course in any way, please review our [Code of Conduct](code-of-conduct).
 
@@ -53,7 +53,7 @@ Please see these [installation notes](installation-help) for help installing sof
 * Additional resources
 * Course presentations
 
-## Schedule in-progress
+## Schedule (in-progress)
 
 All activities are in Loeb G70 unless otherwise noted.
 
@@ -75,40 +75,40 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="27"></a> Saturday, 27 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
 #### <a name="1"></a> Thursday, 1 August
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure (Mihai Pop; Takes places in Lillie)  |  
+|  |   |  
 
