@@ -25,11 +25,11 @@ Please see these [installation notes](installation-help) for help installing sof
 * Tracy Teal  
 * Yana Bromberg  
 * Titus Brown  
-* Ben Callahan  
+* [Ben Callahan](https://callahanlab.cvm.ncsu.edu/)  
 * Susan Holmes  
-* Adina Howe  
+* [Adina Howe](www.germslab.org)  
 * Rob Knight  
-* Mike Lee  
+* [Mike Lee](https://astrobiomike.github.io/research/)  
 * Christian Müller
 * Todd Trangen
 * Tandy Warnow  
