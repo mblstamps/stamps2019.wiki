@@ -59,12 +59,12 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|: ------------- :|:-------------:|
 | 17:00 | Opening Reception<br>(In Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|: ------------- :|:-------------:|
 | 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Unix and project management<br>(Tracy)  |  
