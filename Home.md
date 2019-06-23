@@ -60,7 +60,7 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
 | ------------- |:-------------:|
-| 17:00 | Opening Reception<br>(Takes place in Meigs Room on the second floor of the Swope building)  |  
+| 17:00 | Opening Reception<br>(In Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
