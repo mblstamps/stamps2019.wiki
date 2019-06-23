@@ -37,7 +37,7 @@ Please see these [installation notes](installation-help) for help installing sof
 
 ## Workshop TAs
 * Evan Bolyen  
-* Bryan Martin
+* [Bryan Martin](https://bryandmartin.github.io/)
 * Mike Nute
 * Ryan Peek
 * Taylor Reiter
@@ -149,4 +149,3 @@ All activities are in Loeb G70 unless otherwise noted.
 |:-------------:|:-------------:|
 | 9:00–12:00 | Presentation/Lecture |  
 | 12:00 | Lunch and departure |  
-
