@@ -60,32 +60,32 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 17:00 | Opening Reception<br>(In Meigs Room on second floor of the Swope building)  |  
+| 17:00 | Opening Reception (Mihai)<br>(In Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Unix and project management<br>(Tracy)  |  
+| 14:00–17:00 | Unix and R introductions<br>(Tracy/Mike)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab – Unix and R, bioinformatics workflows  |  
+| 19:00–22:00 | Open lab (Unix and R)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | R bootcamp |  
+| 9:00–12:00 | More R and workflows<br>(Tracy/Titus/...) |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Statistics and R bootcamp<br>(Amy/Tandy) |  
+| 14:00–17:00 | Statistics and R bootcamp<br>(Amy) |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab – Unix and R  |  
+| 19:00–22:00 | Open lab (Unix and R)  |  
 
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
 | 9:00–12:00 | Concept of OTUs and DADA2<br>(Ben)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Taxonomic annotation/phylogenetics<br>(Tandy/Susan)  |  
+| 14:00–17:00 | Heterogeneous data structures and phyloseq<br>(Susan)  |  
 | 17:00–19:00 | Dinner  |  
 | 19:00–22:00 | Open lab  |  
 
@@ -93,11 +93,11 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | QIIME2 (Evan)<br>Assembly (Adina & Titus)  |  
+| 9:00–12:00 | Metagenomic assembly<br> (Titus/Adina)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Heterogeneous data structures and phyloseq<br>(Susan, Adina, and Yana)  |  
+| 14:00–17:00 | Taxonomic annotation and phylogenetics<br>(Tandy)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Lecture<br>(Adina)  |  
+| 19:00–22:00 | Lecture – From field to figures<br>(Adina)  |  
 
 #### <a name="27"></a> Saturday, 27 July
 | **Time**       | **Activity**        |
@@ -107,9 +107,9 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy/Christian)  |  
+| 9:00–12:00 | Network analysis<br>(Christian)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Exploratory statistics, experimental design<br>(Susan/Amy)  |  
+| 14:00–17:00 | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy)  |  
 | 17:00–19:00 | Dinner  |  
 | 19:00–22:00 | Panel (OTU/ASV)  |  
 
@@ -117,27 +117,27 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Network analysis<br>(Christian)  |  
+| 9:00–12:00 | Exploratory statistics and experimental design<br>(Susan)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Assembly (Titus/Todd)<br>Binning (Christian/Evan)  |  
+| 14:00–17:00 | QIIME2<br>(Evan)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab  |  
+| 19:00–22:00 | Optional R geospatial analysis<br>(Ryan Peek)  |  
 
 
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Assembly - reference-guided; strain resolution<br>(Todd)  |  
+| 9:00–12:00 | Assembly - reference-guided, strain resolution, etc.<br>(Todd)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Strain-level analyses<br>(Titus/Todd)  |  
+| 14:00–17:00 | Strain-level analyses (Titus/Todd)<br>Metagenomics workflows/Bringing it all together (Titus)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Panel  |  
+| 19:00–22:00 | Panel (Professional development) |  
 
 
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Functional analyses<br>(Yana)  |  
+| 9:00–12:00 | Functional analysis<br>(Yana)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Lecture (Rob/Curtis)  |  
 | 17:00–19:00 | Dinner  |  
