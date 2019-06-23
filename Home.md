@@ -21,19 +21,19 @@ Please see these [installation notes](installation-help) for help installing sof
 * [1 August](#1)  
 
 ## Workshop Instructors and Lecturers
-* Mihai Pop  
+* [Mihai Pop](http://mpop.umiacs.io/)  
 * Tracy Teal  
-* Yana Bromberg  
-* Titus Brown  
+* [Yana Bromberg](https://bromberglab.org/)  
+* [Titus Brown](http://ivory.idyll.org/lab/)  
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/)  
-* Susan Holmes  
+* [Susan Holmes](http://statweb.stanford.edu/~susan/susan_person.html)  
 * [Adina Howe](www.germslab.org)  
-* Rob Knight  
+* [Rob Knight](https://knightlab.ucsd.edu/)  
 * [Mike Lee](https://astrobiomike.github.io/research/)  
-* Christian Müller
-* Todd Trangen
-* Tandy Warnow  
-* Amy Willis  
+* [Christian Müller](https://www.simonsfoundation.org/team/christian-muller/)
+* [Todd Treangen](https://csweb.rice.edu/todd-treangen)
+* [Tandy Warnow](http://tandy.cs.illinois.edu/)  
+* [Amy Willis](http://statisticaldiversitylab.com/)  
 
 ## Workshop TAs
 * Evan Bolyen  
