@@ -1,7 +1,7 @@
 These are notes on installation for the various tools and packages we'll use throughout the course.
 
 ## Before you arrive
-Before you arrive, you should install three things: a command-line terminal, R, and RStudio.
+Before you arrive, you should try to make sure you have 3 things available on your computer which may or may not be installed already: a command-line terminal, R, and RStudio.
 
 ### Command-line terminal
 If you are bringing a Mac or Linux computer to work on, this is already taken care of for you. If you are bringing a Windows computer, you will need to set up a working command-line environment. 
