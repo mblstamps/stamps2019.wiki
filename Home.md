@@ -59,12 +59,12 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
-|: ------------- :|:-------------:|
+|:-------------:|:-------------:|
 | 17:00 | Opening Reception<br>(In Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
-|: ------------- :|:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Unix and project management<br>(Tracy)  |  
@@ -73,7 +73,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | R bootcamp |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Statistics and R bootcamp<br>(Amy/Tandy) |  
@@ -82,7 +82,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Concept of OTUs and DADA2<br>(Ben)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Taxonomic annotation/phylogenetics<br>(Tandy/Susan)  |  
@@ -92,7 +92,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | QIIME2 (Evan)<br>Assembly (Adina & Titus)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Heterogeneous data structures and phyloseq<br>(Susan, Adina, and Yana)  |  
@@ -101,12 +101,12 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="27"></a> Saturday, 27 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | All day | Free day  |  
 
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy/Christian)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Exploratory statistics, experimental design<br>(Susan/Amy)  |  
@@ -116,7 +116,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Network analysis<br>(Christian)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Assembly (Titus/Todd)<br>Binning (Christian/Evan)  |  
@@ -126,7 +126,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Assembly - reference-guided; strain resolution<br>(Todd)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Strain-level analyses<br>(Titus/Todd)  |  
@@ -136,7 +136,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Functional analyses<br>(Yana)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Lecture (Rob/Curtis)  |  
@@ -146,7 +146,7 @@ All activities are in Loeb G70 unless otherwise noted.
 
 #### <a name="1"></a> Thursday, 1 August
 | **Time**       | **Activity**        |
-| ------------- |:-------------:|
+|:-------------:|:-------------:|
 | 9:00–12:00 | Presentation/Lecture |  
 | 12:00 | Lunch and departure |  
 
