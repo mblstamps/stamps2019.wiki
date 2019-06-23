@@ -8,17 +8,17 @@ Please see these [installation notes](installation-help) for help installing sof
 
 ## Schedule links for STAMPS 2019
 
-* [22 July](#22)  
-* [23 July](#23)  
-* [24 July](#24)  
-* [25 July](#25)  
-* [26 July](#26)  
-* [27 July](#27)  
-* [28 July](#28)  
-* [29 July](#29)  
-* [30 July](#30)  
-* [31 July](#31)  
-* [1 August](#1)  
+* [22 July – Monday](#22)  
+* [23 July – Tuesday](#23)  
+* [24 July – Wednesday](#24)  
+* [25 July – Thursday](#25)  
+* [26 July – Friday](#26)  
+* [27 July – Saturday](#27)  
+* [28 July – Sunday](#28)  
+* [29 July – Monday](#29)  
+* [30 July – Tuesday](#30)  
+* [31 July – Wednesday](#31)  
+* [1 August – Thursday](#1)  
 
 ## Workshop Instructors and Lecturers
 * [Mihai Pop](http://mpop.umiacs.io/)  
