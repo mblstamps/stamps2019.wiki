@@ -40,7 +40,7 @@ Please see these [installation notes](installation-help) for help installing sof
 * [Bryan Martin](https://bryandmartin.github.io/)
 * Mike Nute
 * Ryan Peek
-* Taylor Reiter
+* [Taylor Reiter](https://taylorreiter.github.io/aboutme/)
 * Nidhi Shah
 * Pauline Trinh
 
