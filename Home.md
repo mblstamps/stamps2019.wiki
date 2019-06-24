@@ -36,7 +36,7 @@ Please see these [installation notes](installation-help) for help installing sof
 * [Amy Willis](http://statisticaldiversitylab.com/)  
 
 ## Workshop TAs
-* Evan Bolyen  
+* [Evan Bolyen](https://github.com/ebolyen)  
 * [Bryan Martin](https://bryandmartin.github.io/)
 * Mike Nute
 * Ryan Peek
