@@ -21,19 +21,19 @@ Please see these [installation notes](installation-help) for help installing sof
 * [1 August – Thursday](#1)  
 
 ## Workshop Instructors and Lecturers
-* [Mihai Pop](http://mpop.umiacs.io/)  
-* Tracy Teal  
-* [Yana Bromberg](https://bromberglab.org/)  
-* [Titus Brown](http://ivory.idyll.org/lab/)  
-* [Ben Callahan](https://callahanlab.cvm.ncsu.edu/)  
-* [Susan Holmes](http://statweb.stanford.edu/~susan/susan_person.html)  
-* [Adina Howe](www.germslab.org)  
-* [Rob Knight](https://knightlab.ucsd.edu/)  
-* [Mike Lee](https://astrobiomike.github.io/research/)  
-* [Christian Müller](https://www.simonsfoundation.org/team/christian-muller/)
-* [Todd Treangen](https://csweb.rice.edu/todd-treangen)
-* [Tandy Warnow](http://tandy.cs.illinois.edu/)  
-* [Amy Willis](http://statisticaldiversitylab.com/)  
+* [Mihai Pop](http://mpop.umiacs.io/), University of Maryland  
+* Tracy Teal, The Carpentries  
+* [Yana Bromberg](https://bromberglab.org/), Yale University  
+* [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis  
+* [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
+* [Susan Holmes](http://statweb.stanford.edu/~susan/susan_person.html), Stanford University  
+* [Adina Howe](www.germslab.org), Iowa State University 
+* [Rob Knight](https://knightlab.ucsd.edu/), University of California San Diego  
+* [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center  
+* [Christian Müller](https://www.simonsfoundation.org/team/christian-muller/), Simons Foundation
+* [Todd Treangen](https://csweb.rice.edu/todd-treangen), Rice University
+* [Tandy Warnow](http://tandy.cs.illinois.edu/), University of Illinois at Urbana–Champaign  
+* [Amy Willis](http://statisticaldiversitylab.com/), University of Washington  
 
 ## Workshop TAs
 * [Evan Bolyen](https://github.com/ebolyen)  
