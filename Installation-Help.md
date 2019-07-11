@@ -1,7 +1,16 @@
-These are notes on installation for the various tools and packages we'll use throughout the course.
+Our course consists of a series of lectures and computer labs.  You will need to bring a laptop computer for the labs.  We will be using these laptops to run programs such as R and access cloud computing resources.
+ 
+You are welcome to bring whatever laptop you are used to using (Mac OS, Windows, Linux).  Any modern laptop will have sufficient memory, speed, and power, but it must meet the following minimum requirements:
+ 
+1.  It should be wireless capable, as there are very few Ethernet plugs available.
+ 
+2.  Your power cords should be compatible with US electrical outlets (or bring an appropriate adapter).
+ 
+3.  You must know the administrative password or otherwise have rights to install new software.  If you have no choice except to bring a locked machine on which you cannot install new software, please talk to course directors in advance to be sure that the minimum software is preinstalled on the laptop.
 
-## Before you arrive
-Before you arrive, you should try to make sure you have 3 things available on your computer which may or may not be installed already: a command-line terminal, R, and RStudio.
+4.  Before you arrive, you should try to make sure you have 3 things available on your computer which may or may not be installed already: a command-line terminal, R, and RStudio. Installation instructions are below.
+
+**These are notes on installation for the various tools and packages we'll use throughout the course.**
 
 ### Command-line terminal
 If you are bringing a Mac or Linux computer to work on, this is already taken care of for you. If you are bringing a Windows computer, you will need to set up a working command-line environment. 
