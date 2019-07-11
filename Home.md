@@ -23,7 +23,7 @@ Please see these [installation notes](installation-help) for help installing sof
 ## Workshop Instructors and Lecturers
 * [Mihai Pop](http://mpop.umiacs.io/), University of Maryland  
 * Tracy Teal, The Carpentries  
-* [Yana Bromberg](https://bromberglab.org/), Yale University  
+* [Yana Bromberg](https://bromberglab.org/), Rutgers University  
 * [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis  
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Susan Holmes](http://statweb.stanford.edu/~susan/susan_person.html), Stanford University  
