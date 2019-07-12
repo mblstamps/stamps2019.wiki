@@ -47,8 +47,8 @@ Please see these [installation notes](installation-help) for help installing sof
 ## Information
 
 ### Code of Conduct and Accessibility
-We operate under a [Code of Conduct](https://github.com/mblstamps/stamps2019/wiki/code-of-conduct)
-If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
+- We operate under a [Code of Conduct](https://github.com/mblstamps/stamps2019/wiki/code-of-conduct), and expect cooperation from all attendees to help ensure a professional and positive learning environment.
+- If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
 
 ### Course Communications and Notes
 
