@@ -13,7 +13,7 @@ Harassment includes offensive verbal comments related to gender, gender identity
 
 Attendees asked to stop any harassing behavior are expected to comply immediately.
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact Tracy Teal or Mihai Pop immediately. If either is the cause of your concern, please see the MBL’s Equal Employment Opportunity Coordinator at 508-289-7378 or eeo@mbl.edu.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact Tracy Teal or Mihai Pop or MBL’s Equal Employment Opportunity Coordinator at 508-289-7378 or eeo@mbl.edu immediately.
 
 We expect participants to follow these guidelines at any STAMPS-related event.
 
