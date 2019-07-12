@@ -1,4 +1,6 @@
 Our course consists of a series of lectures and computer labs.  You will need to bring a laptop computer for the labs.  We will be using these laptops to run programs such as R and access cloud computing resources.
+
+## Computer Requirements
  
 You are welcome to bring whatever laptop you are used to using (Mac OS, Windows, Linux).  Any modern laptop will have sufficient memory, speed, and power, but it must meet the following minimum requirements:
  
@@ -9,6 +11,8 @@ You are welcome to bring whatever laptop you are used to using (Mac OS, Windows,
 3.  You must know the administrative password or otherwise have rights to install new software.  If you have no choice except to bring a locked machine on which you cannot install new software, please talk to course directors in advance to be sure that the minimum software is preinstalled on the laptop.
 
 4.  Before you arrive, you should try to make sure you have 3 things available on your computer which may or may not be installed already: a command-line terminal, R, and RStudio. Installation instructions are below.
+
+## Installation
 
 **These are notes on installation for the various tools and packages we'll use throughout the course.**
 
@@ -39,3 +43,7 @@ Linux – https://cran.r-project.org/bin/linux/
 Rstudio is an interface for R that not only makes everything you will do in R easier and more organized, but it’s also invaluable for reproducibility of your analyses as it makes it second-nature to generate and save log files (R scripts) of everything you’re doing.
 
 Download and install the appropriate version of RStudio for your system from here: https://www.rstudio.com/products/rstudio/download/#download
+
+## MBL Wifi
+
+When you check in at the Swope Building you will be issued an MBL ID card that will provide access to the cafeteria and buildings after-hours; please keep it with you.  This card has the code you will need to register your laptop with the MBL-REGISTER wireless network.  Instructions for registering will be available when you check in.  You will need to use the MBL-REGISTER network (not the MBLGuest network) for most aspects of the workshop, so please make sure you can establish the connection. 
