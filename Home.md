@@ -121,7 +121,7 @@ All activities are in Loeb G70 unless otherwise noted.
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | QIIME2<br>(Evan)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Optional R geospatial analysis<br>(Ryan Peek)  |  
+| 19:00–22:00 | Evening Reception |  
 
 
 #### <a name="30"></a> Tuesday, 30 July
