@@ -4,7 +4,9 @@ This page is the central hub for all things STAMPS 2019 🙂 ([#stamps2019](http
 
 If you are participating in the course in any way, please review our [Code of Conduct](code-of-conduct).
 
-Please see these [installation notes](installation-help) for help installing software needed for the course. 
+## Before the course
+
+You will need to bring a laptop to actively participate in this course. Please see [this information(installation-help) for information on computer requirements, help installing software needed for the course and on how to get onto the MBL wifi network. 
 
 ## Schedule links for STAMPS 2019
 
