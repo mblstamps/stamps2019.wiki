@@ -65,18 +65,18 @@ All activities are in Loeb G70 unless otherwise noted.
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Orientation – Bootcamp: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
+| 9:00–12:00 | Orientation: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Unix and R introductions<br>(Tracy/Mike)  |  
+| 14:00–17:00 | Unix and R introductions<br>(Tracy/Mike Lee)  |  
 | 17:00–19:00 | Dinner  |  
 | 19:00–22:00 | Open lab (Unix and R)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | More R and workflows<br>(Tracy/Titus/...) |  
+| 9:00–12:00 | More R and workflows<br>(Tracy/Titus) |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Statistics and R bootcamp<br>(Amy) |  
+| 14:00–17:00 | Statistics and R <br>(Amy) |  
 | 17:00–19:00 | Dinner  |  
 | 19:00–22:00 | Open lab (Unix and R)  |  
 
@@ -86,8 +86,9 @@ All activities are in Loeb G70 unless otherwise noted.
 | 9:00–12:00 | Concept of OTUs and DADA2<br>(Ben)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Heterogeneous data structures and phyloseq<br>(Susan)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab  |  
+| 17:00–19:00 | Dinner  | 
+| 19:00-20:00 | Open   |
+| 20:00–22:00 | Open lab  |  
 
 
 #### <a name="26"></a> Friday, 26 July
@@ -95,9 +96,10 @@ All activities are in Loeb G70 unless otherwise noted.
 |:-------------:|:-------------:|
 | 9:00–12:00 | Metagenomic assembly<br> (Titus/Adina)  |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Taxonomic annotation and phylogenetics<br>(Tandy)  |  
+| 14:00–17:00 | Taxonomic annotation and phylogenetics<br>(Tandy/Mike Nute)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Lecture – From field to figures<br>(Adina)  |  
+| 19:00–20:00 | Lecture – From field to figures<br>(Adina)  |  
+| 20:00-22:00 | Open lab |
 
 #### <a name="27"></a> Saturday, 27 July
 | **Time**       | **Activity**        |
@@ -111,13 +113,14 @@ All activities are in Loeb G70 unless otherwise noted.
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Panel (OTU/ASV)  |  
+| 19:00–20:00 | Panel (OTU/ASV)  |  
+| 20:00-22:00 | Open Lab |
 
 
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Exploratory statistics and experimental design<br>(Susan)  |  
+| 9:00–12:00 | Exploratory statistics<br>(Susan)  |  
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | QIIME2<br>(Evan)  |  
 | 17:00–19:00 | Dinner  |  
@@ -131,7 +134,8 @@ All activities are in Loeb G70 unless otherwise noted.
 | 12:00–14:00 | Lunch  |  
 | 14:00–17:00 | Strain-level analyses (Titus/Todd)<br>Metagenomics workflows/Bringing it all together (Titus)  |  
 | 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Panel (Professional development) |  
+| 19:00–20:00 | Panel (Professional development) |  
+| 20:00-22:00 | Open Lab |
 
 
 #### <a name="31"></a> Wednesday, 31 July
