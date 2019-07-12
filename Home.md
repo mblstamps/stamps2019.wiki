@@ -76,7 +76,7 @@ All activities are in Loeb G70 unless otherwise noted.
 |:-------------:|:-------------:|
 | 9:00–12:00 | More R and workflows<br>(Tracy/Titus) |  
 | 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Statistics and R <br>(Amy) |  
+| 14:00–17:00 | Statistics and Statistical thinking <br>(Amy) |  
 | 17:00–19:00 | Dinner  |  
 | 19:00–22:00 | Open lab (Unix and R)  |  
 
