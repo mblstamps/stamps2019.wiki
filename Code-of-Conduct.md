@@ -1,4 +1,4 @@
-## STAMPS Code of Conduct
+## STAMPS Code of Conduct guidelines
 
 All STAMPS attendees are expected to comply with the Marine Biological Laboratory's expectations for [respect and responsibility](http://www.mbl.edu/hr/files/2013/12/2017-MBL-Respect-and-Responsiblity-Flyer.pdf) and their [Code of Conduct](http://www.mbl.edu/policies/code-of-conduct/). We will enforce this code as needed. We expect cooperation from all attendees to help ensure a safe and respectful environment for everybody. 
 
