@@ -15,16 +15,13 @@ You are welcome to bring whatever laptop you are used to using (Mac OS, Windows,
 
 ## Installation
 
-**These are notes on installation for the various tools and packages we'll use throughout the course.**
-
 ### Command-line terminal
-If you are bringing a Mac or Linux computer to work on, this is already taken care of for you. If you are bringing a Windows computer, you will need to set up a Unix-like command-line environment. 
+If you are bringing a Mac or Linux computer to work on, these already have the required command-line environment. If you are bringing a Windows computer, you will need to set up a Unix-like command-line environment. 
 
-* If your operating system is Windows 10 or later, the operating system includes a way to run a command-line environment. You can follow the helpful steps outlined [here](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) to get set up.
+* If the operating system is Windows 10 or later, it includes a way to run a Unix-like command-line environment. You can follow the helpful steps outlined [here](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) to get set up.
 
-* If you have an earlier Windows operating system, you can set up a command-line working environment relatively easily through [Git for Windows](https://gitforwindows.org/) by following these steps.  
-  * Download the "Git-2.22.0-64-bit.exe
-" file from the Git for Windows [download page](https://github.com/git-for-windows/git/releases/tag/v2.22.0.windows.1)  
+* If the operating system is an earlier version, you can set up a command-line working environment relatively easily through [Git for Windows](https://gitforwindows.org/) by following these steps.  
+  * Download the "Git-2.22.0-64-bit.exe" file from the Git for Windows [download page](https://github.com/git-for-windows/git/releases/tag/v2.22.0.windows.1)  
   * After it is finished downloading, run the installer by opening the file and proceed through the installation:  
     * installing in the default folder location is fine
     * for "Which components should be installed?", make sure the following boxes are checked: "On the Desktop"; "Git Bash Here"; "Git GUI Here"; "Associate .git* configuration files with the default text editor"; and "Associate .sh files to be run with Bash"
@@ -35,7 +32,7 @@ If you are bringing a Mac or Linux computer to work on, this is already taken ca
   * When the installation is finished, you should be able to open a terminal window by launching Git Bash from your desktop. 
 
 ### R 
-R is a programming language that is extremely useful for statistical analysis and generating figures. We will have available and be using some cloud-computing resources, but you may wish to have R and RStudio installed on your local computer as well. If so, you can follow the instructions at the following pages to download and install the appropriate version for your operating system:  
+R is a programming language that is extremely useful for statistical analysis and generating figures. We will have available and be using some cloud-computing resources for the course that will provide the R environment needed, but you may wish to have R and RStudio installed on your local computer as well. If so, you can follow the instructions at the following pages to download and install the appropriate version for your operating system:  
 
 Mac – https://cran.r-project.org/bin/macosx/  
 Windows – https://cran.r-project.org/bin/windows/base/  
