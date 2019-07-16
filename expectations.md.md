@@ -3,7 +3,7 @@
 ## Introduction
 Everyone who participates in the STAMPS 2019 workshop shares the responsibility of creating a welcoming environment for learning and networking. As such, we would like to outline workshop guidelines for everyone and expectations for people based on their participation role below. 
 
-> **Note:** *All STAMPS participants must follow the event [Code of Conduct](code-of-conduct.html).* Our first priority is to provide and sustain a safe and welcoming environment for learning and teaching!  
+> **Note:** *All STAMPS participants must follow the event [Code of Conduct](code-of-conduct).* Our first priority is to provide and sustain a safe and welcoming environment for learning and teaching!  
 
 ## Workshop Guidelines 
 1. **Our primary commitment is to learn from each other.** We will listen to each other and talk *to* each other, rather than *at* each other. We acknowledge differences amongst us in backgrounds, skills, interests, and values. We realize that it is these very differences that will increase our awareness and understanding through this process.
