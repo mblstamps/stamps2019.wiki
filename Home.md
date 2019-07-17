@@ -43,7 +43,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 * Mike Nute
 * [Ryan Peek](https://ryanpeek.github.io/)
 * [Taylor Reiter](https://taylorreiter.github.io/aboutme/)
-* Nidhi Shah
+* [Nidhi Shah](https://shahnidhi.github.io/)
 * Pauline Trinh
 
 ## Information
