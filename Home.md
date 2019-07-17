@@ -6,7 +6,7 @@ If you are participating in the course in any way, please review our [Code of Co
 
 ## Before the course
 
-You will need to bring a laptop to actively participate in this course. Please see [this information(installation-help) for information on computer requirements, help installing software needed for the course and on how to get onto the MBL wifi network. 
+You will need to bring a laptop to actively participate in this course. Please see [this information](installation-help) for information on computer requirements, help installing software needed for the course, and how to get onto the MBL wifi network. 
 
 ## Schedule links for STAMPS 2019
 
