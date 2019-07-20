@@ -1,4 +1,5 @@
 * [**Home**](home)
+  * [**Schedule**](home#schedule)
 * [**Code of Conduct**](code-of-conduct)
 * [**Expectations**](expectations)
   * [**Workshop guidelines**](expectations#workshop-guidelines)
