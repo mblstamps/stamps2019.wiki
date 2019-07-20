@@ -49,7 +49,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 ## Information
 
 ### Code of Conduct and Accessibility
-- We operate under a [Code of Conduct](https://github.com/mblstamps/stamps2019/wiki/code-of-conduct), and expect cooperation from all attendees to help ensure a professional and positive learning environment.
+- We operate under a [Code of Conduct](code-of-conduct), and [expect](expectations) cooperation from everyone involved in any capacity to help ensure a professional and positive learning environment.
 - If you have any accessibility needs or need designated time or space for nursing, contact Tracy Teal or MBL's Equal Employment Opportunity Coordinator Carol Hamel <chamel@mbl.edu>.
 
 ### Course Communications and Notes
@@ -62,51 +62,51 @@ You will need to bring a laptop to actively participate in this course. Please s
 
 ## Schedule
 
-> All activities are in Loeb G70 unless otherwise noted.
+> All activities are in Loeb G70 unless otherwise noted. All times in EDT (UTC-4).
 
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 17:00 | Opening Reception (Mihai)<br>(In Meigs Room on second floor of the Swope building)  |  
+| 5 pm | Opening Reception (Mihai)<br>(In Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Orientation: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Unix and R introductions<br>(Tracy/Mike Lee)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab (Unix and R)  |  
+| 9 am – 12 pm | Orientation: Metagenomics approaches, course structure<br>(Mihai Pop; Takes places in Lillie building)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Unix and R introductions<br>(Tracy/Mike Lee)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 10 pm | Open lab (Unix and R)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | More R and workflows<br>(Tracy/Titus) |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Statistics and Statistical thinking <br>(Amy) |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Open lab (Unix and R)  |  
+| 9 am – 12 pm | More R and workflows<br>(Tracy/Titus) |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Statistics and Statistical thinking <br>(Amy) |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 10 pm | Open lab (Unix and R)  |  
 
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Concept of OTUs and DADA2<br>(Ben)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Heterogeneous data structures and phyloseq<br>(Susan)  |  
-| 17:00–19:00 | Dinner  | 
-| 19:00-20:00 | Open   |
-| 20:00–22:00 | Open lab  |  
+| 9 am – 12 pm | Concept of OTUs and DADA2<br>(Ben)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Heterogeneous data structures and phyloseq<br>(Susan)  |  
+| 5 – 7 pm | Dinner  | 
+| 7 – 8 pm | Open   |
+| 8 – 10 pm | Open lab  |  
 
 
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Metagenomic assembly<br> (Titus/Adina)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Taxonomic annotation and phylogenetics<br>(Tandy/Mike Nute)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–20:00 | Lecture – From field to figures<br>(Adina)  |  
-| 20:00-22:00 | Open lab |
+| 9 am – 12 pm | Metagenomic assembly<br> (Titus/Adina)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Taxonomic annotation and phylogenetics<br>(Tandy/Mike Nute)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 8 pm | Lecture – From field to figures<br>(Adina)  |  
+| 8 – 10 pm | Open lab |
 
 #### <a name="27"></a> Saturday, 27 July
 | **Time**       | **Activity**        |
@@ -116,47 +116,47 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Network analysis<br>(Christian)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–20:00 | Panel (OTU/ASV)  |  
-| 20:00-22:00 | Open Lab |
+| 9 am – 12 pm | Network analysis<br>(Christian)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Statistical estimation: alpha/beta diversity and differential abundance<br>(Amy)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 8 pm | Panel (OTU/ASV)  |  
+| 8 – 10 pm | Open Lab |
 
 
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Exploratory statistics<br>(Susan)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | QIIME2<br>(Evan)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Evening Reception |  
+| 9 am – 12 pm | Exploratory statistics<br>(Susan)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | QIIME2<br>(Evan)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 10 pm | Evening Reception |  
 
 
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Assembly - reference-guided, strain resolution, etc.<br>(Todd)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Strain-level analyses (Titus/Todd)<br>Metagenomics workflows/Bringing it all together (Titus)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–20:00 | Panel (Professional development) |  
-| 20:00-22:00 | Open Lab |
+| 9 am – 12 pm | Assembly - reference-guided, strain resolution, etc.<br>(Todd)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Strain-level analyses (Titus/Todd)<br>Metagenomics workflows/Bringing it all together (Titus)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 8 pm | Panel (Professional development) |  
+| 8 – 10 pm | Open Lab |
 
 
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Functional analysis<br>(Yana)  |  
-| 12:00–14:00 | Lunch  |  
-| 14:00–17:00 | Lecture (Rob/Curtis)  |  
-| 17:00–19:00 | Dinner  |  
-| 19:00–22:00 | Lecture (Rob/Curtis)  |  
+| 9 am – 12 pm | Functional analysis<br>(Yana)  |  
+| 12 – 2 pm | Lunch  |  
+| 2 – 5 pm | Lecture (Rob/Curtis)  |  
+| 5 – 7 pm | Dinner  |  
+| 7 – 10 pm | Lecture (Rob/Curtis)  |  
 
 
 #### <a name="1"></a> Thursday, 1 August
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9:00–12:00 | Presentation/Lecture |  
-| 12:00 | Lunch and departure |  
+| 9 am – 12 pm | Presentation/Lecture |  
+| 12 pm | Lunch and departure |  
