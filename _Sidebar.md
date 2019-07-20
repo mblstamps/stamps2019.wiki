@@ -1,6 +1,7 @@
 * [**Home**](home)
 * [**Code of Conduct**](code-of-conduct)
 * [**Expectations**](expectations)
+  * [**Workshop guidelines**](expectations#workshop-guidelines)
   * [**Learners**](expectations#expectations-of-event-learners)
   * [**Instructors/TAs**](expectations#expectations-of-instructors-and-tas)
   * [**Organizers**](expectations#expectations-of-workshop-organizers)
