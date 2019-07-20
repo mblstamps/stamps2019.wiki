@@ -1,1 +1,1 @@
-[**Home**](home) | [**Code of Conduct**](code-of-conduct) | [**Expectations**](expectations) | [**Installation help**](installation-help)
+[**Home**](home) -- [**Code of Conduct**](code-of-conduct) -- [**Expectations**](expectations) -- [**Installation help**](installation-help)
