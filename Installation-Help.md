@@ -21,7 +21,7 @@ If you are bringing a Mac or Linux computer to work on, these already have the r
 * If the operating system is Windows 10 or later, it includes a way to run a Unix-like command-line environment. You can follow the helpful steps outlined [here](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) to get set up.
 
 * If the operating system is an earlier version, you can set up a command-line working environment relatively easily through [Git for Windows](https://gitforwindows.org/) by following these steps.  
-  * Download the "Git-2.22.0-64-bit.exe" file from the Git for Windows [download page](https://github.com/git-for-windows/git/releases/tag/v2.22.0.windows.1)  
+  * Download the "Git-2.22.0-64-bit.exe" file from the Git for Windows [download page](https://github.com/git-for-windows/git/releases/tag/v2.22.0.windows.1) (scroll down a little bit to "Assets")  
   * After it is finished downloading, run the installer by opening the file and proceed through the installation:  
     * installing in the default folder location is fine
     * for "Which components should be installed?", make sure the following boxes are checked: "On the Desktop"; "Git Bash Here"; "Git GUI Here"; "Associate .git* configuration files with the default text editor"; and "Associate .sh files to be run with Bash"
