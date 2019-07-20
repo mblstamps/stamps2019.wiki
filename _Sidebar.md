@@ -1,5 +1,5 @@
 * [**Home**](home)
-  * [**Schedule**](home#schedule)
+  * [**Schedule**](home#schedule-links-for-stamps-2019)
 * [**Code of Conduct**](code-of-conduct)
 * [**Expectations**](expectations)
   * [**Workshop guidelines**](expectations#workshop-guidelines)
