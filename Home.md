@@ -40,7 +40,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 ## Workshop TAs
 * [Evan Bolyen](https://github.com/ebolyen)  
 * [Bryan Martin](https://bryandmartin.github.io/)
-* Mike Nute
+* [Mike Nute](https://github.com/MGNute)
 * [Ryan Peek](https://ryanpeek.github.io/)
 * [Taylor Reiter](https://taylorreiter.github.io/aboutme/)
 * [Nidhi Shah](https://shahnidhi.github.io/)
