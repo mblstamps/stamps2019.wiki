@@ -15,7 +15,7 @@ You are welcome to bring whatever laptop you are used to using (Mac OS, Windows,
 
 ## Installation
 
-### Command-line terminal
+### A Unix-like command-line terminal
 If you are bringing a Mac or Linux computer to work on, these already have the required command-line environment. If you are bringing a Windows computer, you will need to set up a Unix-like command-line environment. 
 
 * If the operating system is Windows 10 or later, it includes a way to run a Unix-like command-line environment. You can follow the helpful steps outlined [here](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/) to get set up.
