@@ -29,6 +29,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 * [Titus Brown](http://ivory.idyll.org/lab/), University of California Davis  
 * [Ben Callahan](https://callahanlab.cvm.ncsu.edu/), North Carolina State University
 * [Susan Holmes](http://statweb.stanford.edu/~susan/susan_person.html), Stanford University  
+* [Curtis Huttenhower](http://huttenhower.sph.harvard.edu/), Harvard University
 * [Adina Howe](www.germslab.org), Iowa State University 
 * [Rob Knight](https://knightlab.ucsd.edu/), University of California San Diego  
 * [Mike Lee](https://astrobiomike.github.io/research/), NASA Ames Research Center  
