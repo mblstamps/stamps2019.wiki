@@ -93,7 +93,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | **Concept of OTUs and DADA2**<br>(Ben)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Heterogeneous data structures and phyloseq**<br>(Susan)  |  
+| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan)  |  
 | 5 – 7 pm | Dinner  | 
 | 7 – 8 pm | Open  |
 | 8 – 10 pm | **Open lab**  |  
@@ -128,7 +128,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Exploratory statistics**<br>(Susan)  |  
+| 9 am – 12 pm | **[Exploratory statistics](http://web.stanford.edu/class/bios221/stamps/Multireveal.html)**<br>(Susan)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **QIIME2**<br>(Evan)  |  
 | 5 – 7 pm | Dinner  |  
