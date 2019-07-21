@@ -161,3 +161,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | Presentation/Lecture |  
 | 12 pm | Lunch and departure |  
+
+<!--
+link to page for storing IP addresses: https://hackmd.io/@astrobiomike/stamps2019
+-->
