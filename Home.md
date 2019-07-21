@@ -68,12 +68,12 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 5 pm | **Opening Reception** <br>(Mihai; in Meigs Room on second floor of the Swope building)  |  
+| 5 pm | **Opening Reception** <br>(in Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai Pop; Takes places in Lillie building)  |  
+| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai; in Lillie building)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Unix and R introductions**<br>(Tracy/Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
