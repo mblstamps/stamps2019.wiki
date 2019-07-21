@@ -140,7 +140,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | **Assembly - reference-guided, strain resolution, etc.**<br>(Todd)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Strain-level analyses** (Titus/Todd)<br>Metagenomics workflows/Bringing it all together (Titus)  |  
+| 2 – 5 pm | **Strain-level analyses** (Titus/Todd)<br>**Metagenomics workflows/Bringing it all together** (Titus)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Panel** (Professional development) |  
 | 8 – 10 pm | **Open Lab** |
