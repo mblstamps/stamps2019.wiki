@@ -107,8 +107,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 2 – 5 pm | **Taxonomic annotation and phylogenetics**<br>(Tandy/Mike Nute)  |  
 | 5 – 6:30 pm | Dinner  |  
 | 6:30 pm – 7:30 pm | **Lecture – From field to figures**<br>(Adina)  |  
-| 8 – 9 pm | [MBL Friday Night Lecture](https://www.mbl.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D13274503)The Future of Ocean Conservation"
-Ayana Elizabeth Johnson, New York University; Ocean Collectiv |
+| 8 – 9 pm | [MBL Friday Night Lecture](https://www.mbl.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D13274503) _The Future of Ocean Conservation_ Ayana Elizabeth Johnson, New York University; Ocean Collectiv |
 | 9 - 10 pm | **Open lab** |
 
 #### <a name="27"></a> Saturday, 27 July
