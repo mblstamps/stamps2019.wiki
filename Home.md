@@ -68,7 +68,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="22"></a> Monday, 22 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 5 pm | **Opening Reception** <br>(in Meigs Room on second floor of the Swope building)  |  
+| 7 pm | **Opening Reception** <br>(in Meigs Room on second floor of the Swope building)  |  
 
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
