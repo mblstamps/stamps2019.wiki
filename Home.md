@@ -23,7 +23,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 * [1 August – Thursday](#1)  
 
 ---
-**[Link to instances](https://hackmd.io/@astrobiomike/stamps2019)**
+
+**[Link to cloud instance info](https://hackmd.io/@astrobiomike/stamps2019)**
+
 ---
 
 ## Workshop Instructors and Lecturers
