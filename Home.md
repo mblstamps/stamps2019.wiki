@@ -22,6 +22,10 @@ You will need to bring a laptop to actively participate in this course. Please s
 * [31 July – Wednesday](#31)  
 * [1 August – Thursday](#1)  
 
+---
+**[Link to instances](https://hackmd.io/@astrobiomike/stamps2019)**
+---
+
 ## Workshop Instructors and Lecturers
 * [Mihai Pop](http://mpop.umiacs.io/), University of Maryland  
 * Tracy Teal, The Carpentries  
