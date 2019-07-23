@@ -88,7 +88,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Open lab** ([Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and R)  |  
+| 7 – 10 pm | **Open lab** ([Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and R)<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
@@ -97,7 +97,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Open lab**  |  
+| 7 – 10 pm | **Open lab**<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
 
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
