@@ -79,7 +79,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai; in Lillie building)  |  
+| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and R introductions**<br>(Tracy/Mike Lee)  |  
 | 5 – 7 pm | Dinner  |  
