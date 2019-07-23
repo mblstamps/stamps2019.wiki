@@ -4,6 +4,11 @@ This page is the central hub for all things STAMPS 2019 🙂 ([#stamps2019](http
 
 If you are participating in the course in any way, please review our [Code of Conduct](code-of-conduct), and visit our [Expectations](expectations) page. 
 
+For any help on the MBL campus, you can dial 0 from any of the campus phones and they'll direct you to the resource you need. A campus accessibility map, shuttle schedule, hours for facilities and more is available through the [MBL App](https://www.mbl.edu/connect-to-the-mbl/).
+
+Emergency: 911; x7911 (from MBL phones); 508-289-7217 (security); x7217 (security from MBL phones) 
+
+
 ## Before the course
 
 You will need to bring a laptop to actively participate in this course. Please see [here](installation-help) for information on computer requirements, help installing software needed for the course, and how to get onto the MBL wifi network. 
