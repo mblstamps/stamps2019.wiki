@@ -84,7 +84,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **[Orientation: Metagenomics approaches, course structure]()**<br>(Mihai Pop)  |  
+| 9 am – 12 pm | **[Orientation: Metagenomics approaches, course structure](https://github.com/mblstamps/stamps2019/blob/master/STAMPS2019_overview_Pop.pdf)**<br>(Mihai Pop)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
 | 5 – 7 pm | Dinner  |  
