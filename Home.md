@@ -79,27 +79,27 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="23"></a> Tuesday, 23 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai)  |  
+| 9 am – 12 pm | **Orientation: Metagenomics approaches, course structure**<br>(Mihai Pop)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and R introductions**<br>(Tracy/Mike Lee)  |  
+| 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 10 pm | **Open lab** ([Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and R)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **More R and workflows**<br>(Tracy/Titus) |  
+| 9 am – 12 pm | **More R and workflows**<br>(Tracy Teal) |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy) |  
+| 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 10 pm | **Open lab**  |  
 
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Concept of OTUs and DADA2**<br>(Ben)  |  
+| 9 am – 12 pm | **Concept of OTUs and DADA2**<br>(Ben Callahan)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan)  |  
+| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan Holmes)  |  
 | 5 – 7 pm | Dinner  | 
 | 7 – 8 pm | Open  |
 | 8 – 10 pm | **Open lab**  |  
@@ -108,11 +108,11 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Metagenomic assembly**<br> (Titus/Adina)  |  
+| 9 am – 12 pm | **Metagenomic assembly**<br> (Titus Brown/Adina Howe)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Taxonomic annotation and phylogenetics**<br>(Tandy/Mike Nute)  |  
+| 2 – 5 pm | **Taxonomic annotation and phylogenetics**<br>(Tandy Warnow/Mike Nute)  |  
 | 5 – 6:30 pm | Dinner  |  
-| 6:30 pm – 7:30 pm | **Lecture – From field to figures**<br>(Adina)  |  
+| 6:30 pm – 7:30 pm | **Lecture – From field to figures**<br>(Adina Howe)  |  
 | 8 – 9 pm | [MBL Friday Night Lecture](https://www.mbl.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3D13274503) _The Future of Ocean Conservation_ Ayana Elizabeth Johnson, New York University; Ocean Collectiv |
 | 9 - 10 pm | **Open lab** |
 
@@ -124,9 +124,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Network analysis**<br>(Christian)  |  
+| 9 am – 12 pm | **Network analysis**<br>(Christian Müller)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Statistical estimation: alpha/beta diversity and differential abundance**<br>(Amy)  |  
+| 2 – 5 pm | **Statistical estimation: alpha/beta diversity and differential abundance**<br>(Amy Willis)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Panel** (OTU/ASV)  |  
 | 8 – 10 pm | **Open Lab** |
@@ -135,9 +135,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="29"></a> Monday, 29 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **[Exploratory statistics](http://web.stanford.edu/class/bios221/stamps/Multireveal.html)**<br>(Susan)  |  
+| 9 am – 12 pm | **[Exploratory statistics](http://web.stanford.edu/class/bios221/stamps/Multireveal.html)**<br>(Susan Holmes)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **QIIME2**<br>(Evan)  |  
+| 2 – 5 pm | **QIIME2**<br>(Evan Bolyen)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 10 pm | **Evening Reception** |  
 
@@ -145,9 +145,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Assembly - reference-guided, strain resolution, etc.**<br>(Todd)  |  
+| 9 am – 12 pm | **Assembly - reference-guided, strain resolution, etc.**<br>(Todd Treangen)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Strain-level analyses** (Titus/Todd)<br>**Metagenomics workflows/Bringing it all together** (Titus)  |  
+| 2 – 5 pm | **Strain-level analyses** (Titus Brown/Todd Treangen)<br>**Metagenomics workflows/Bringing it all together** (Titus)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Panel** (Professional development) |  
 | 8 – 10 pm | **Open Lab** |
@@ -156,11 +156,11 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Functional analysis**<br>(Yana)  |  
+| 9 am – 12 pm | **Functional analysis**<br>(Yana Bromberg)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Lecture** (Rob/Curtis)  |  
+| 2 – 5 pm | **Lecture** (Rob Knight (remote)) / Curtis Huttenhower  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Lecture** (Rob/Curtis)  |  
+| 7 – 10 pm | **Lecture** (Curtis Huttenhower)  |  
 
 
 #### <a name="1"></a> Thursday, 1 August
