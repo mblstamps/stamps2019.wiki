@@ -89,7 +89,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | Dplyr in R (Tracy)  |
-| 8 – 10 pm | **Open lab** <br>([Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R](https://datacarpentry.org/R-ecology-lesson/))<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
+| 8 – 10 pm | **Open lab** <br>[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R](https://datacarpentry.org/R-ecology-lesson/)<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
