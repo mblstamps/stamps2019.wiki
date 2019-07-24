@@ -88,13 +88,13 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R introductions](https://datacarpentry.org/R-ecology-lesson/)**<br>(Mike Lee/Tracy Teal)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | Dplyr in R (Tracy)  |
+| 7 – 8 pm | dplyr in R (Tracy)  |
 | 8 – 10 pm | **Open lab** <br>[Unix](https://astrobiomike.github.io/stamps2019/unix-crash-course) and [R](https://datacarpentry.org/R-ecology-lesson/)<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
 
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **More R and workflows** (Tracy Teal)<br>[Titus Brown On Workflows](https://ndownloader.figshare.com/files/16526090) |  
+| 9 am – 12 pm | **[Data visualization in R](https://datacarpentry.org/R-ecology-lesson/04-visualization-ggplot2.html) and [workflows](https://docs.google.com/presentation/d/1SKVFs37X7SB6KXC3tOiXb_CYOilbcUem/edit#slide=id.p9)** (Tracy Teal)<br>[Titus Brown On Workflows](https://ndownloader.figshare.com/files/16526090) |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
