@@ -94,7 +94,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="24"></a> Wednesday, 24 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **More R and workflows**<br>(Tracy Teal) |  
+| 9 am – 12 pm | **More R and workflows** (Tracy Teal)<br>[Titus Brown On Workflows](https://ndownloader.figshare.com/files/16526090) |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy Willis) |  
 | 5 – 7 pm | Dinner  |  
