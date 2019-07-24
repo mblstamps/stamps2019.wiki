@@ -96,7 +96,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | [Data visualization in R](https://datacarpentry.org/R-ecology-lesson/04-visualization-ggplot2.html) and [workflows](https://docs.google.com/presentation/d/1SKVFs37X7SB6KXC3tOiXb_CYOilbcUem/edit#slide=id.p1) (Tracy Teal)<br>[Titus Brown On Workflows](https://ndownloader.figshare.com/files/16526090) |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Statistics and Statistical thinking** <br>(Amy Willis) |  
+| 2 – 5 pm | [**Statistics Bootcamp**](https://github.com/statdivlab/stamps2019/blob/master/statistics/statistics-lecture-2019-no-jokes.pdf) <br>([Amy Willis](http://statisticaldiversitylab.com/)) |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 10 pm | **Open lab**<br>[Phyloseq and friends :)](http://web.stanford.edu/class/bios221/stamps/SH.html)  |  
 
