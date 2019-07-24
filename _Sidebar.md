@@ -7,3 +7,4 @@
   * [**Instructors/TAs**](expectations#expectations-of-instructors-and-tas)
   * [**Organizers**](expectations#expectations-of-workshop-organizers)
 * [**Installation help**](installation-help)
+* [**Resources**](resources)
