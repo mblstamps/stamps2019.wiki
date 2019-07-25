@@ -103,7 +103,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="25"></a> Thursday, 25 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Concept of OTUs and DADA2**<br>(Ben Callahan)  |  
+| 9 am – 12 pm | **[Concept of OTUs and DADA2](https://github.com/mblstamps/stamps2019/https://github.com/mblstamps/stamps2019/tree/master/dada2)**<br>(Ben Callahan)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan Holmes)  |  
 | 5 – 7 pm | Dinner  | 
