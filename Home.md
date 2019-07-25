@@ -105,7 +105,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | **[Concept of OTUs and DADA2](https://github.com/mblstamps/stamps2019/blob/master/dada2/README.md)**<br>(Ben Callahan)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan Holmes)<br>[Slides](https://github.com/mblstamps/stamps2019/raw/master/phyloseq/STAMPS_heterogeneity.pdf)<br>`download.file("http://web.stanford.edu/class/bios221/stamps/Phyloseq_Lab.Rmd","Phyloseq_Lab.Rmd")`  |  
+| 2 – 5 pm | **[Heterogeneous data structures and phyloseq](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>(Susan Holmes)<br>[Slides](https://github.com/mblstamps/stamps2019/raw/master/phyloseq/STAMPS_heterogeneity.pdf)<br>`download.file("http://web.stanford.edu/class/bios221/stamps/Phyloseq_Lab.Rmd", "Phyloseq_Lab.Rmd")`  |  
 | 5 – 7 pm | Dinner  | 
 | 7 – 8 pm | **Using positive and negative controls**<br>(Ben Callahan)  |
 | 8 – 10 pm | **Open lab**  |  
