@@ -23,10 +23,15 @@ We have a page where we collecting responses to questions asked in class or via 
 
 ### Data visualization in R
 
-- [A with all the colors and names](https://www.nceas.ucsb.edu/~frazier/RSpatialGuides/colorPaletteCheatsheet.pdf)
 - [Color in R from Stat 545](http://stat545.com/block018_colors.html) - Section on color in R from Jenny Bryan's 545 class
 - [Awesome book on data visualization](https://serialmentor.com/dataviz/)- Fundamentals of Data Visualization, A guide to making visualizations that accurately reflect the data, tell a story, and look professional.
-- [Specifically on using ggplot and visualization](http://socviz.co/)
+- [Specifically on using `ggplot` and visualization](http://socviz.co/)
 - [R Cookbook for graphs](http://www.cookbook-r.com/Graphs/)
 
+### Working with Spatial Data in R (Making Maps)
 
+- [Mapping in R](https://ryanpeek.github.io/mapping-in-R-workshop/)
+- [Geographic Data Analysis in R by Lovelace et al](https://geocompr.robinlovelace.net/)
+- [Using Census Data in R with tidycensus package](https://walkerke.github.io/tidycensus/)
+- [USGS Water Data in R](https://owi.usgs.gov/R/)
+- [An amazing package for working with spatial data in R `sf`](https://r-spatial.github.io/sf/)
