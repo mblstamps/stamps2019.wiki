@@ -134,7 +134,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Statistical estimation: alpha/beta diversity and differential abundance**<br>(Amy Willis)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | **Panel** (OTU/ASV)  |  
+| 7 – 8 pm | **Working with remote computers (ssh/conda)**  |  
 | 8 – 10 pm | **Open Lab** |
 
 
