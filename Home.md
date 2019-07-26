@@ -114,7 +114,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="26"></a> Friday, 26 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Metagenomic assembly**<br> (Titus Brown/Adina Howe)<br>[Trimming](https://github.com/mblstamps/stamps2019/wiki/trimming.md)<br>[Assembly](https://github.com/mblstamps/stamps2019/blob/master/assembly/megahit.rst#run-the-megahit-assembler)  |  
+| 9 am – 12 pm | **Metagenomic assembly**<br> (Titus Brown/Adina Howe)<br>[Trimming](https://github.com/mblstamps/stamps2019/blob/master/assembly/trimming.md#metagenome-quality-trimming)<br>[Assembly](https://github.com/mblstamps/stamps2019/blob/master/assembly/megahit.rst#run-the-megahit-assembler)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | [**Taxonomic annotation and phylogenetics**](http://tandy.cs.illinois.edu/stamps-warnow-2019-v2.pdf) and [**PASTA**](https://github.com/mblstamps/stamps2019/blob/master/tipp/warnow-msa-methods.pdf)<br>(Tandy Warnow/Mike Nute)<br>[tutorial link](https://github.com/MGNute/stamps-tutorial) |  
 | 5 – 6:30 pm | Dinner  |  
