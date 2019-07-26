@@ -35,3 +35,7 @@ We have a page where we collecting responses to questions asked in class or via 
 - [Using Census Data in R with tidycensus package](https://walkerke.github.io/tidycensus/)
 - [USGS Water Data in R](https://owi.usgs.gov/R/)
 - [An amazing package for working with spatial data in R `sf`](https://r-spatial.github.io/sf/)
+
+## Data!
+
+- [Respect your data](http://www.earnhart.org/papers/respect_for_data_annotated_AMSTAT.pdf)
