@@ -135,7 +135,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Estimating abundance and diversity](https://github.com/statdivlab/stamps2019/tree/master/estimation)**<br>(Amy Willis)  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 8 pm | **Working with remote computers (ssh/conda)**  |  
+| 7 – 8 pm | **[Working with remote computers (ssh)](https://github.com/mblstamps/stamps2019/wiki/ssh-and-more)**  |  
 | 8 – 10 pm | **Open Lab** |
 
 
