@@ -157,7 +157,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 2 – 5 pm | **Strain-level analyses** (Titus Brown/Todd Treangen)<br>**Metagenomics workflows/Bringing it all together** (Titus)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Panel** (Professional development) |  
-| 8 – 10 pm | **Open Lab** |
+| 8 – 10 pm | **Open Lab**<br>Optional discussion/overview of [amplicon/marker-gene sequencing and metagenomics in microbial ecology](https://astrobiomike.github.io/misc/amplicon_and_metagen) |
 
 
 #### <a name="31"></a> Wednesday, 31 July
