@@ -10,7 +10,7 @@ download.file("https://ndownloader.figshare.com/files/16638143", destfile = "STA
 untar("STAMPS_Network_tutorial.tar.gz")
 
 setwd("~/STAMPS_Network_tutorial/")
-download.file("https://ndownloader.figshare.com/files/16638776", destfile = "STAMPS_Network_tutorial2019.R")
+download.file("https://ndownloader.figshare.com/files/16639130", destfile = "STAMPS_Network_tutorial2019.R")
 
 file.edit("STAMPS_Network_tutorial2019.R")
 ```
