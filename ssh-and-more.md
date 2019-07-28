@@ -20,10 +20,20 @@ We’ve been accessing these remote computers through Jupyter notebook and R Stu
 
 What they will all have is `ssh`. It’s a direct connection to those remote computers. It will put you at the command line of your remote computer. 
 
-So, we want to go through how to `ssh` to these computers. This will be the same for any system you use. Below we’ve linked to the Data Carpentry Genomics `ssh` material because it will be updated as things change, while this workshop will not. 
-Instructions for how to use `ssh` can be found [here](https://datacarpentry.org/cloud-genomics/02-logging-onto-cloud/index.html).
+We learned some general Unix commands at the start of the workshop, like `head` and `cp`. `ssh` Is just another command, it requires one positional argument that specifies where we want to connect to, and we can provide that with our remote instance user name (which is also our group names), followed by the “@“ symbol, and then the IP address of our remote instance. 
 
-Note there is a drop down menu to select UNIX or Windows operating system. If you are working with a windows computer, you may have a UNIX-like environment already installed. This includes the ubuntu subsystem available for Windows 10, or programs like git bash.
+Here’s an example that won’t work because it’s not the right IP address:
+```
+ssh stamps19@162.259.122.12
+```
+
+We can get our correct user name and IP address from the [page we’ve been using to link to our Jupyter and RStudio environments](https://hackmd.io/@astrobiomike/stamps2019). 
+
+Try to connect to your remote instance using `ssh`!
+
+After we do, we are in our cloud computers just like if we used the Jupyter link we used before. 
+
+We can exit with `exit`.
 
 ## Resources
 
@@ -53,5 +63,4 @@ HOMEWORK: On this Google doc, under your name, answer the question:
 "I have installed and open RStudio on my local computer: yes/no"
 "I have installed the ‘tidyverse’ package in R on my computer: yes/no"
 "My plans for remote computing are:  And fill in the info"
-
 
