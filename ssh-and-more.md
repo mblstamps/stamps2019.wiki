@@ -22,7 +22,7 @@ What they will all have is `ssh`. It’s a direct connection to those remote com
 
 We learned some general Unix commands at the start of the workshop, like `head` and `cp`. `ssh` Is just another command, it requires one positional argument that specifies where we want to connect to, and we can provide that with our remote instance user name (which is also our group names), followed by the “@“ symbol, and then the IP address of our remote instance. 
 
-Here’s an example that won’t work because it’s not the right IP address:
+Here’s an example of what this would look like for someone in the group “stamps19”, though it won’t work because it’s not the right IP address:
 ```
 ssh stamps19@162.259.122.12
 ```
