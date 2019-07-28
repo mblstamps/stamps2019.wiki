@@ -20,7 +20,11 @@ We’ve been accessing these remote computers through Jupyter notebook and R Stu
 
 What they will all have is `ssh`. It’s a direct connection to those remote computers. It will put you at the command line of your remote computer. 
 
-We learned some general Unix commands at the start of the workshop, like `head` and `cp`. `ssh` Is just another command, it requires one positional argument that specifies where we want to connect to, and we can provide that with our remote instance user name (which is also our group names), followed by the “@“ symbol, and then the IP address of our remote instance. 
+We learned some general Unix commands at the start of the workshop, like `head` and `cp`. `ssh` Is just another command, it requires one positional argument that specifies where we want to connect to – we can provide this by specifying: 1) our remote instance user name (which is also our group names); 2) followed by the “@“ symbol; and then 3) the IP address of our remote instance. This looks something like this:
+
+```
+username@IP_address
+```
 
 Here’s an example of what this would look like for someone in the group “stamps19”, though it won’t work because it’s not the right IP address:
 ```
@@ -31,7 +35,7 @@ We can get our correct user name and IP address from the [page we’ve been usin
 
 Try to connect to your remote instance using `ssh`!
 
-After we do, we are in our cloud computers just like if we used the Jupyter link we used before. 
+After we do, we are in our cloud computers just like if we used the Jupyter link we used before :) 
 
 We can exit with `exit`.
 
