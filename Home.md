@@ -133,7 +133,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | **Network analysis**<br>(Christian Müller)<br>[Tutorial](https://github.com/mblstamps/stamps2019/wiki/network-tutorial)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Estimating abundance and diversity**<br>(Amy Willis)  |  
+| 2 – 5 pm | **[Estimating abundance and diversity](https://github.com/statdivlab/stamps2019/tree/master/estimation)**<br>(Amy Willis)  |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Working with remote computers (ssh/conda)**  |  
 | 8 – 10 pm | **Open Lab** |
