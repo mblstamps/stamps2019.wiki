@@ -2,7 +2,7 @@
 Open your instance RStudio terminal as we have before by finding your name on [this page](https://hackmd.io/@astrobiomike/stamps2019) and clicking the link for RStudio.
 
 Then when in RStudio, copy and paste the following code block to run these commands in order to get the tutorial and data:
-
+**In RStudio**
 ```
 setwd("~/")
 
