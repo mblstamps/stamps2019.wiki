@@ -31,20 +31,20 @@ Note there is a drop down menu to select UNIX or Windows operating system. If yo
 
 #### Amazon Web Services
 
-Pros: anyone can use AWS any time! It's very reliable, and allows access to really large computers.
-Cons: $$$
-[Instructions](https://datacarpentry.org/genomics-workshop/AMI-setup/index.html) for how to start an AWS Instance
+Pros: anyone can use AWS any time! It's very reliable, and allows access to really large computers.  
+Cons: $$$  
+[Instructions](https://datacarpentry.org/genomics-workshop/AMI-setup/index.html) for how to start an AWS Instance  
 
 
 #### Jetstream
 
-Pros: Free, allows access to the exact computers we are using during STAMPS.
-Cons: Have to apply, limited computer sizes (~120GB Ram), sometimes finicky.
-[Instructions](https://angus.readthedocs.io/en/2019/jetstream/boot.html) for how to start an Jetstream Instance
+Pros: Free, allows access to the exact computers we are using during STAMPS.  
+Cons: Have to apply, limited computer sizes (~120GB Ram), sometimes finicky.  
+[Instructions](https://angus.readthedocs.io/en/2019/jetstream/boot.html) for how to start an Jetstream Instance  
 
 ### Institutional HPCs
 
-Sometimes, institutions have there own high performance compute clusters. Usually, institutions prepare their own guidelines on how to interact with these systems.
+Sometimes, institutions have their own high performance compute clusters. Usually, institutions prepare their own guidelines on how to interact with these systems.
 
 A general overview of how clusters work can be found [here](https://angus.readthedocs.io/en/2019/Intro_to_Cluster.html).
 
