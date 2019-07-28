@@ -11,6 +11,8 @@ untar("STAMPS_Network_tutorial.tar.gz")
 
 setwd("~/STAMPS_Network_tutorial/")
 download.file("https://ndownloader.figshare.com/files/16638776", destfile = "STAMPS_Network_tutorial2019.R")
+
+file.edit("STAMPS_Network_tutorial2019.R")
 ```
 
 Now we'll be working following the tutorial in RStudio!
