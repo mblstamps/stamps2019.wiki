@@ -131,7 +131,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="28"></a> Sunday, 28 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Network analysis**<br>(Christian Müller)<br>[Tutorial] (https://github.com/mblstamps/stamps2019/wiki/network-tutorial) [Lecture slides 1] (https://www.dropbox.com/s/vr3gqvw6z9chfgi/STAMPS_Network_1_2019.pdf?dl=0) [Lecture slides 2] (https://www.dropbox.com/s/v1lfju3sosktnxw/STAMPS_Network_3_2019.pdf?dl=0) [Lecture slides 3](https://www.dropbox.com/s/v1lfju3sosktnxw/STAMPS_Network_3_2019.pdf?dl=0) |
+| 9 am – 12 pm | **Network analysis**<br>(Christian Müller)<br>[Tutorial](https://github.com/mblstamps/stamps2019/wiki/network-tutorial) [Lecture slides 1](https://www.dropbox.com/s/vr3gqvw6z9chfgi/STAMPS_Network_1_2019.pdf?dl=0) [Lecture slides 2](https://www.dropbox.com/s/v1lfju3sosktnxw/STAMPS_Network_3_2019.pdf?dl=0) [Lecture slides 3](https://www.dropbox.com/s/v1lfju3sosktnxw/STAMPS_Network_3_2019.pdf?dl=0) |
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **[Estimating abundance and diversity](https://github.com/statdivlab/stamps2019/tree/master/estimation)**<br>(Amy Willis)  |  
 | 5 – 7 pm | Dinner  |  
