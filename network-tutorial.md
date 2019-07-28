@@ -10,7 +10,7 @@ download.file("https://ndownloader.figshare.com/files/16638143", destfile = "STA
 untar("STAMPS_Network_tutorial.tar.gz")
 
 setwd("~/STAMPS_Network_tutorial/")
-download.file("<COMING-SOON!!>", destfile = "STAMPS_Network_tutorial2019.R")
+download.file("https://raw.githubusercontent.com/mblstamps/stamps2019/master/STAMPS_Network_tutorial2019.R", destfile = "STAMPS_Network_tutorial2019.R")
 ```
 
 Now we'll be working following the tutorial in RStudio!
