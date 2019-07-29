@@ -145,8 +145,8 @@ You will need to bring a laptop to actively participate in this course. Please s
 | 9 am – 12 pm | **[Exploratory statistics (index of links)](http://web.stanford.edu/class/bios221/stamps/SH.html)**<br>[Multivariate slides pdf](http://web.stanford.edu/class/bios221/stamps/MultivariateAnalysis.pdf)<br>(Susan Holmes)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **QIIME 2**<br>(Evan Bolyen) <br> [Slides](https://docs.google.com/presentation/d/1cYNI0_N39WuRLEOZq-zJW9P2l4x_4nlYXyGHxQckwt0/edit?usp=sharing) <br> [Tutorial start](https://gist.github.com/ebolyen/ea43dbb162150cebfd33de7d3a57b1fa) |  
-| 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Evening Reception** |  
+| 5 – 6 pm | Reception - Meigs Room  |  
+| 6 – 8 pm | **Evening Reception Dinner - Meigs Room ** |  
 
 
 #### <a name="30"></a> Tuesday, 30 July
