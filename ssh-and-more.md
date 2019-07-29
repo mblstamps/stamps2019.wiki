@@ -63,7 +63,9 @@ Sometimes, institutions have their own high performance compute clusters. Usuall
 A general overview of how clusters work can be found [here](https://angus.readthedocs.io/en/2019/Intro_to_Cluster.html).
 
 
-HOMEWORK: On this Google doc, under your name, answer the question: 
+HOMEWORK: [Homework Google doc](https://docs.google.com/document/d/1iWk8XKoe-wf3PWsfI0CAfLHag-YproJDtN0n7YZz7kE/edit#)
+
+On this Google doc, under your name, answer the question: 
 "I have a working Unix-like command line on my local computer: yes/no"
 "I have installed and open RStudio on my local computer: yes/no"
 "I have installed the ‘tidyverse’ package in R on my computer: yes/no"
