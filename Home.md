@@ -152,7 +152,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | [**Metagenomics workflows/Bringing it all together**](https://github.com/mblstamps/stamps2019/blob/master/atlas/atlas-pipeline.md) (Titus) <br> & **Assembly - reference-guided, strain resolution, etc.**(Todd Treangen)  |  
+| 9 am – 12 pm | [**Metagenomics workflows/Bringing it all together**](https://github.com/mblstamps/stamps2019/blob/master/atlas/atlas-pipeline.md) (Taylor) <br> & **Assembly - reference-guided, strain resolution, etc.**(Todd Treangen)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 5 pm | **Strain-level analyses** (Titus Brown/Todd Treangen) |  
 | 5 – 7 pm | Dinner  |  
