@@ -152,9 +152,9 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="30"></a> Tuesday, 30 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | [**Metagenomics workflows/Bringing it all together**](https://github.com/mblstamps/stamps2019/blob/master/atlas/atlas-pipeline.md) (Taylor) <br> **[Assembly graph visualization and assembly variants lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/Treangen_STAMPS_2019_all.pdf)** (Todd Treangen) <br>  **[MetagenomeScope tutorial](https://gitlab.com/treangen/stamps2019/README.md#part1)** (Todd Treangen)  |  
+| 9 am – 12 pm | [**Metagenomics workflows/Bringing it all together**](https://github.com/mblstamps/stamps2019/blob/master/atlas/atlas-pipeline.md) (Taylor) <br> **[Assembly graph visualization and assembly variants lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/metagenomescope_lecture.pdf)** (Todd) <br>  **[MetagenomeScope tutorial](https://gitlab.com/treangen/stamps2019/README.md#part1)**  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **[Reference-guided assembly and strain-level analyses tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md)** (Todd Treangen) |  
+| 2 – 5 pm |[Reference-guided metagenomic assembly lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/metacompass_lecture.pdf) (Todd) <br> [MetaCompass tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md#part2) <br> [Strain-level analyses lecture (PDF)](https://github.com/mblstamps/stamps2019/blob/master/treangen/parsnp_lecture.pdf) <br> [ParSNP tutorial](https://gitlab.com/treangen/stamps2019/blob/master/README.md#part3) |  
 | 5 – 7 pm | Dinner  |  
 | 7 – 8 pm | **Panel** (Professional development) |  
 | 8 – 10 pm | **Open Lab**<br>Optional discussion/overview of [amplicon/marker-gene sequencing and metagenomics in microbial ecology](https://astrobiomike.github.io/misc/amplicon_and_metagen) |
