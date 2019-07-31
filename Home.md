@@ -165,9 +165,12 @@ You will need to bring a laptop to actively participate in this course. Please s
 |:-------------:|:-------------:|
 | 9 am – 12 pm | **Functional analysis**<br>(Yana Bromberg)  |  
 | 12 – 2 pm | Lunch  |  
-| 2 – 5 pm | **Lecture** (Rob Knight (remote)) / Curtis Huttenhower  |  
+| 2 – 3 pm | **[Microbial community multi'omics](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps01_intro-hmp2_07-30-19.pdf)** (Curtis Huttenhower)  |  
+| 3 – 3:15 pm | Break  |  
+| 3:15 – 4 pm | **[bioBakery overview](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps02_biobakery_07-30-19.pdf)** (Curtis Huttenhower)  |  
+| 4 – 5 pm | **Lecture** (Rob Knight (remote))  |  
 | 5 – 7 pm | Dinner  |  
-| 7 – 10 pm | **Lecture** (Curtis Huttenhower)  |  
+| 7 – 10 pm | **bioBakery labs** ([StrainPhlAn](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps03_strains_07-30-19.pdf), [HUMAnN2](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps04_humann_07-30-19.pdf), [MaAsLin2](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps05_maaslin_07-30-19.pdf): Curtis Huttenhower)  |  
 
 
 #### <a name="1"></a> Thursday, 1 August
