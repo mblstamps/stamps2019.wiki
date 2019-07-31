@@ -163,7 +163,7 @@ You will need to bring a laptop to actively participate in this course. Please s
 #### <a name="31"></a> Wednesday, 31 July
 | **Time**       | **Activity**        |
 |:-------------:|:-------------:|
-| 9 am – 12 pm | **Functional analysis**<br>(Yana Bromberg)  |  
+| 9 am – 12 pm | **[Functional analysis](https://cloud.bromberglab.org/index.php/s/6Qd9ayeNAgEjEAr)**<br>(Yana Bromberg)  |  
 | 12 – 2 pm | Lunch  |  
 | 2 – 3 pm | **[Microbial community multi'omics](https://gitlab.com/mblstamps/stamps2019/blob/master/biobakery/stamps01_intro-hmp2_07-30-19.pdf)** (Curtis Huttenhower)  |  
 | 3 – 3:15 pm | Break  |  
